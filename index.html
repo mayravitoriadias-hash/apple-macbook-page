@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Product Page</title>
+    <meta name="description" content="A dark product page inspired by Apple.">
+    <link rel="stylesheet" href="./Assets/Style.css">
+    <link rel="stylesheet" href="./Assets/Reset.css">
+    <link rel="stylesheet" href="./Assets/Responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER / MENU SUPERIOR -->
+    <header class="reveal-fade">
+        <div class="header-container">
+            <!-- Marca / nome do produto -->
+            <div class="header-brand reveal-text">
+                <a href="#">MacBook Pro</a>
+            </div>
+            <div class="mobile-menu" 
+    role="button" 
+    tabindex="0" 
+    aria-label="Abrir menu"
+    aria-expanded="false">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+
+            <div class="header-action">
+                <!-- Navegação principal -->
+                <nav class="header-nav" aria-label="Menu principal">
+                    <ul class="nav-list reveal-text">
+                        <li class="active-menu"><a href="#hero">Overview</a></li>
+                        <li><a href="#highlights">Tech Specs</a></li>
+                        <li><a href="#closerlook">Compare</a></li>
+                        <li><a href="#pickyourquick">Pick your quick</a></li>
+                    </ul>
+                   
+                </nav>
+
+                <!-- Botão do topo -->
+                <a href="#" class="btn btn-primary reveal-text">Buy</a>
+            </div>
+            
+
+        </div>
+    </header>
+
+
+    <main>
+        <!-- hero -->
+        <section id="hero" class="hero-section">
+
+            <!-- Vídeo de fundo -->
+            <div class="video-wrap">
+                <video class="hero-video" autoplay muted loop playsinline>
+    <source src="https://res.cloudinary.com/dcfd3isng/video/upload/v1777582513/hero_video_macbook_jorwru.webm" type="video/webm">
+    <source src="https://res.cloudinary.com/dcfd3isng/video/upload/v1777582523/hero_video_macbook_tw4nux.mp4" type="video/mp4">
+  </video>
+            </div>
+            <!-- Overlay opcional -->
+            <div class="hero-overlay"></div>
+
+            <!-- Conteúdo acima do vídeo -->
+            <div class="hero-content">
+
+                <!-- Lado esquerdo -->
+                <div class="hero-text">
+                    <p class="reveal-text delay-1">MacBook Pro</p>
+                    <h1 class="reveal-text delay-2">Fast runs in the family.</h1>
+                    <p class="reveal-text delay-3">Now with M5, M5 Pro, and M5 Max.</p>
+                </div>
+
+                <!-- Lado direito -->
+                <div class="hero-cta-block">
+                    <p class="hero-price">From $1699<br>or $141.58/mo. for 12 mo.</p>
+                    <a href="#" class="btn btn-primary">Buy</a>
+                </div>
+
+            </div>
+        </section>
+
+      <!-- section 2 hightlights -->
+        <section id="highlights" class="highlights-section">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="head-s2 reveal-text">Get the highlights.</h2>
+                <a class="section2-a reveal-text" href="#">Watch the film <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                        height="16" fill="#86ddf5" class="bi bi-arrow-right-circle" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z" />
+                    </svg></a>
+            </div>
+
+            <!-- slides -->
+            <div class="highlights-slider-viewport reveal-fade">
+                <div class="highlights-slider">
+
+                    <!--Cada div é um slide-->
+                    <div class="slide-card active-slide slide-card1">
+
+                        <div class="slide-text">
+                            <h3 class="slide-title">M5, M5 Pro, and M5 Max.</h3>
+                            <p class="slide-description">One big, powerful family.</p>
+                        </div>
+                    </div>
+                    <div class="slide-card slide-card2">
+
+                        <div class="slide-text">
+                            <h3 class="slide-title">macOS Tahoe. Stunning new design with Liquid Glass,<br> intuitive productivity tools, and a reimagined Spotlight.</h3>
+                           
+                        </div>
+                    </div>
+                    <div class="slide-card slide-card3">
+
+                        <div class="slide-text">
+                            <h3 class="slide-title">A powerful plataform for artificial intelligence<br>Smart to the core.</h3>
+                           
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- slider navigation -->
+
+            <div class="slider-navigation">
+                <div class="slider-dot is-active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+            <div class="h4-bottom-slider">
+                <h4 class="reveal-text">Take a Closer look.</h4>
+            </div>
+
+        </section>
+
+<!-- section 3 table + cards -->
+        <section id="closerlook" class="features-section">
+
+            <div class="features-layout">
+
+                <!-- Lado esquerdo / menu lateral -->
+                <aside class="features-sidebar">
+
+                    <!-- Item 1 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button active-tab" type="button" data-target="panel-sizes"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Sizes
+                        </button>
+
+                        <div class="feature-tab-content is-open">
+                            <p>Available in multiple sizes designed for portability and performance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-colors"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Colors
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Available in two stunning finishes. MacBook Pro shown in Space Black.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-display"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Display
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Brilliant display designed for color accuracy, brightness and detail.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-connectivity"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Connectivity
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Multiple ports and high-speed connections for professional workflows.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-camera"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Camera
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Advanced camera system for sharper calls and better image quality.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-audio"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Mics and speakers
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Studio-quality microphones and immersive speakers for rich sound.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="feature-tab-item">
+                        <button class="feature-tab-button" type="button" data-target="panel-durability"><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-plus-circle" viewBox="0 0 16 16">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16" />
+                                <path
+                                    d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" />
+                            </svg>
+                            Durability
+                        </button>
+                        <div class="feature-tab-content">
+                            <p>Premium materials and solid construction for everyday professional use.</p>
+                        </div>
+                    </div>
+
+                </aside>
+
+                <!-- Lado direito / painéis que trocam -->
+                <div class="features-panels">
+
+                
+                    <div class="feature-panel active-panel" id="panel-sizes">
+                        <img src="./Assets/img-vid/display apple.jpg" alt="Tamanhos do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-colors">
+                        <img src="./Assets/img-vid/colors apple.jpg" alt="Cores do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-display">
+                        <img src="./Assets/img-vid/3.png" alt="Tela do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-connectivity">
+                        <img class="conectivity" src="./Assets/img-vid/conect apple.jpg" alt="Conectividade do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-camera">
+                        <img  class="camera" src="./Assets/img-vid/2.png" alt="Câmera do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-audio">
+                        <img src="./Assets/img-vid/1.png" alt="Áudio do produto">
+                    </div>
+
+                    <div class="feature-panel" id="panel-durability">
+                        <img src="./Assets/img-vid/durability apple.jpg" alt="Durabilidade do produto">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+        </section>
+<!-- section 4 final with a video -->
+        <section id="pickyourquick" class="reveal-section">
+
+            <!-- camada do vídeo -->
+            <div class="reveal-media-layer">
+                <video class="reveal-video" autoplay muted loop playsinline
+                    poster="COLE_AQUI_O_LINK_DO_POSTER_FINAL.jpg">
+                    <source src="https://res.cloudinary.com/dcfd3isng/video/upload/v1777582964/abstract-background_poaeot.webm"
+                    src="https://res.cloudinary.com/dcfd3isng/video/upload/v1777584317/abstract-background_1_ot6izj.mp4"
+                    >
+                    
+                </video>
+                <div class="reveal-overlay"></div>
+            </div>
+
+            <!-- camada do conteúdo -->
+            <div class="reveal-content-layer">
+                <div class="reveal-sticky-content">
+                    <p class="reveal-kicker">Performance</p>
+
+                    <div class="reveal-heading-wrap">
+                        <h2 class="reveal-mask-text h2mask">
+                            M5. M5 Pro. M5 Max.<br>Pick your quick.
+                        </h2>
+
+                        <h2 class="reveal-mask-text reveal-mask-text-secondary">
+                            M5. M5 Pro. M5 Max.<br>Pick your quick.
+                        </h2>
+                    </div>
+
+                    <div class="reveal-final-text">
+                        <p>
+                            Our most advanced series of chips ever built for a pro laptop. Each chip in the M5 family
+                            delivers phenomenal single and multithreaded CPU performance and faster unified memory,
+                            giving you the kind of speed you’ve never thought possible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="Main.js"></script>
+</body>
+
+</html>
