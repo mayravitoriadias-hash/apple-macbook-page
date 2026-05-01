@@ -83,13 +83,34 @@
     margin-left: 20px;
 }
 .features-sidebar {
-    min-width: 400px;
+     width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    margin-left: 0px;
+
 }
+.feature-tab-content{
+    margin-left: 0px;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
 .conectivity {
    object-position: 70% center;
 }
 .camera {
     object-position: 30% center;
+}
+.reveal-final-text p {
+  font-size: 16px;
+}
+.reveal-final-text {
+   max-width: 300px;
+}
+
+.reveal-mask-text {
+  font-size:40px;
 }
 
 }

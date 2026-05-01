@@ -229,6 +229,7 @@ li.active-menu::after {
   padding-top: 50px;
   background-color: rgb(29, 29, 29);
   overflow: hidden;
+ 
 }
 .section-header {
   display: flex;
@@ -378,6 +379,7 @@ li.active-menu::after {
   padding-bottom: 0;
   overflow: hidden;
   position: relative;
+  margin-bottom: 100px;
 }
 .features-layout {
   display: flex;
